@@ -1,0 +1,5 @@
+# manim 0.22.1 is the version this skill was tested with.
+manim==0.22.1
+soundfile
+huggingface-hub
+faster-whisper

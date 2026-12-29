@@ -1,0 +1,12 @@
+# Compiled machine-specific openmoss runtime binaries (~75 MB)
+# Build locally with: bash scripts/build_runtime.sh
+runtime/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / editor noise
+.DS_Store
+*.swp

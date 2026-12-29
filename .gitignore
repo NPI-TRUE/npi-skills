@@ -1,0 +1,9 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / editor noise
+.DS_Store
+*.swp
+*~

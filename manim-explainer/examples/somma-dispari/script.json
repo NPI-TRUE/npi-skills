@@ -1,0 +1,49 @@
+{
+  "title": "La somma dei numeri dispari",
+  "language": "Italian",
+  "theme": "stampa",
+  "thread": "Un solo quadratino genera tutte le file; le file si piegano e diventano il quadrato; il quadrato cresce fino a diecimila e si riavvolge nel quadratino iniziale",
+  "voice": "default_it",
+  "segments": [
+    {
+      "id": "s1_file",
+      "text": "Uno. Tre. Cinque. Sette. Sono i primi numeri dispari, messi in fila come quadratini.",
+      "goal": "Vedere i dispari come file di quadratini",
+      "visual": "Ogni fila nasce da quella sotto, che sale e si allarga",
+      "handoff": "Le quattro file restano e cominciano a piegarsi",
+      "cues": ["Uno", "Tre", "Cinque", "Sette"]
+    },
+    {
+      "id": "s2_piega",
+      "text": "Adesso pieghiamo ogni fila a metà. Il tre abbraccia l'uno, il cinque abbraccia il tre, il sette abbraccia tutti. Giriamo la figura, ed ecco un quadrato: quattro per lato, sedici in tutto.",
+      "goal": "Scoprire che le file formano un quadrato",
+      "visual": "Le file si piegano una sull'altra, il rombo ruota e diventa un quadrato",
+      "handoff": "Il quadrato resta fermo a sinistra, la somma resta a destra",
+      "cues": ["Il tre", "il cinque", "il sette", "Giriamo", "quattro", "sedici"]
+    },
+    {
+      "id": "s3_prossimo",
+      "text": "E il prossimo? Copiamo il lato in alto, copiamo il lato a destra, e resta scoperto solo l'angolo. Quattro, più quattro, più uno: nove. Proprio il dispari che viene dopo il sette.",
+      "goal": "Capire perché serve sempre il dispari successivo",
+      "visual": "Una copia del bordo sale, una va a destra, un quadratino chiude l'angolo",
+      "handoff": "Il nove si aggiunge alla somma e la crescita continua",
+      "cues": ["il prossimo", "copiamo il lato a destra", "l'angolo", "Quattro", "più uno", "Proprio"]
+    },
+    {
+      "id": "s4_cresce",
+      "text": "Così il quadrato può crescere quanto vuole: ogni dispari gli aggiunge una cornice. Dopo dieci giri siamo a cento. Dopo cento giri, a diecimila.",
+      "goal": "Generalizzare",
+      "visual": "Il quadrato guadagna cornici senza fermarsi, i numeri corrono con lui",
+      "handoff": "I numeri diventano lettere, il quadrato non cambia",
+      "cues": ["ogni dispari", "cento", "diecimila"]
+    },
+    {
+      "id": "s5_regola",
+      "text": "Ecco perché la somma dei primi enne numeri dispari fa sempre enne al quadrato. E tutto comincia da un solo quadratino.",
+      "goal": "Dare la regola e chiudere il cerchio",
+      "visual": "La formula prende il posto dei numeri, poi tutto si riavvolge nel primo quadratino",
+      "handoff": "Fine: la stessa immagine dell'inizio",
+      "cues": ["la somma", "enne al quadrato", "E tutto"]
+    }
+  ]
+}
