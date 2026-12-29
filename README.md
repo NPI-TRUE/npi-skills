@@ -14,6 +14,7 @@ Collection of reusable AI agent skills.
 ```text
 .
 ├── quick-choices/
+│   ├── README.md
 │   └── SKILL.md
 └── manim-explainer/
     ├── SKILL.md
@@ -34,5 +35,7 @@ git clone git@github.com:NPI-TRUE/npi-skills.git
 ln -s "$(pwd)/npi-skills/quick-choices" ~/.gemini/config/skills/quick-choices
 ln -s "$(pwd)/npi-skills/manim-explainer" ~/.gemini/config/skills/manim-explainer
 ```
+
+For `quick-choices`, see [`quick-choices/README.md`](quick-choices/README.md) for the recommended snippet to add to `GEMINI.md` or `CLAUDE.md`.
 
 For `manim-explainer`, see [`manim-explainer/README.md`](manim-explainer/README.md) for Python environment setup and building the local `openmoss` runtime (`runtime/` binaries are excluded from git).
